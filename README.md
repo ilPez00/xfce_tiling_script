@@ -43,3 +43,4 @@ Bind these commands to keyboard shortcuts in **Settings -> Keyboard -> Applicati
 - `Super+1`: `/path/to/xfce-tiling.py columns`
 - `Super+2`: `/path/to/xfce-tiling.py 66-33`
 - `Super+3`: `/path/to/xfce-tiling.py fibonacci`
+# xfce_tiling_script
